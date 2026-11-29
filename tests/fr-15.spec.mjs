@@ -80,7 +80,9 @@ for (const row of cases.filter(item => ['create', 'required', 'reject'].includes
     if (response.ok()) {
       // Preserve the visible effect of accepting an invalid product before failing.
       await expect(productForm(page).getByPlaceholder('Tên sản phẩm')).toHaveValue('');
-      await expect(productRow(page, name.trim()).last()).toBeVisible();
+      const invalidRow = productRow(page, name.trim()).last();
+      await expect(invalidRow).toBeVisible();
+      await invalidRow.scrollIntoViewIfNeeded();
     }
     expect(response.ok(), `Sản phẩm không hợp lệ bị từ chối, HTTP thực tế: ${response.status()}`).toBe(false);
   });

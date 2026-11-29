@@ -31,8 +31,8 @@ const total = page => page.getByText(/^Tổng thanh toán:/);
 
 async function assertApplied(page, row) {
   await expect(page.getByText(/Áp dụng thành công/)).toBeVisible();
-  await expect(savings(page)).toContainText(money(row.discount));
-  await expect(total(page)).toContainText(money(row.final));
+  await expect.soft(savings(page)).toHaveText(`Tiết kiệm: ${money(row.discount)}`);
+  await expect.soft(total(page)).toHaveText(`Tổng thanh toán: ${money(row.final)}`);
 }
 
 for (const row of cases.filter(item => item.outcome === 'applied')) {
@@ -61,6 +61,6 @@ for (const row of cases.filter(item => item.outcome !== 'applied')) {
       }
     }
     await expect(savings(page)).toBeHidden();
-    await expect(total(page)).toContainText(money(original));
+    await expect(total(page)).toHaveText(`Tổng thanh toán: ${money(original)}`);
   });
 }

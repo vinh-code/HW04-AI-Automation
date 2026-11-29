@@ -1,0 +1,16 @@
+{
+  "name": "hw04-eshop-automation",
+  "version": "1.0.0",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node scripts/run-suite.mjs",
+    "setup": "node scripts/setup-sut.mjs"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.61.1"
+  },
+  "private": true
+}

@@ -1,0 +1,4 @@
+{
+  "customer": {"email": "test@eshop.com", "password": "Test1234!"},
+  "admin": {"email": "admin@eshop.com", "password": "Admin123!"}
+}

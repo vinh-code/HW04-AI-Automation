@@ -83,3 +83,45 @@ for (const row of cases.filter(item => ['create', 'required', 'reject'].includes
     expect(response.ok(), `Sản phẩm không hợp lệ bị từ chối, HTTP thực tế: ${response.status()}`).toBe(false);
   });
 }
+
+for (const row of cases.filter(item => ['edit', 'isolate', 'cancel', 'delete'].includes(item.operation))) {
+  test(`${row.id} ${row.title}`, async ({ page }) => {
+    const suffix = randomUUID().slice(0, 8);
+    const name = `${row.name} ${suffix}`;
+    const created = await createProduct(page, { ...row, name });
+    if (row.operation === 'delete') {
+      const [response] = await Promise.all([
+        productResponse(page, 'DELETE'),
+        created.getByRole('button', { name: 'Xóa' }).click(),
+      ]);
+      expect(response.ok()).toBe(true);
+      await expect(created).toHaveCount(0);
+      await page.reload({ waitUntil: 'domcontentloaded' });
+      await openProducts(page);
+      await expect(productRow(page, name)).toHaveCount(0);
+      return;
+    }
+    const newName = `${row.newName} ${suffix}`;
+    await created.getByRole('button', { name: 'Sửa' }).click();
+    await expect(productForm(page).getByPlaceholder('Tên sản phẩm')).toHaveValue(name);
+    await fillProduct(page, { name: newName, price: row.newPrice });
+    if (row.operation === 'cancel') {
+      await page.getByRole('button', { name: 'Hủy sửa' }).click();
+      await expect(created).toBeVisible();
+      await expect(productRow(page, newName)).toHaveCount(0);
+      return;
+    }
+    const [response] = await Promise.all([productResponse(page, 'PUT'), save(page).click()]);
+    expect(response.ok()).toBe(true);
+    if (row.operation === 'isolate') {
+      await expect(productRow(page, newName).first()).toBeVisible();
+      await expect(productRow(page, row.other), 'Tên sản phẩm khác phải giữ nguyên').toBeVisible();
+      await expect(productRow(page, newName)).toHaveCount(1);
+    } else {
+      await page.reload({ waitUntil: 'domcontentloaded' });
+      await openProducts(page);
+      await expect(productRow(page, newName)).toContainText(`${row.newPrice} ₫`);
+      await expect(productRow(page, name)).toHaveCount(0);
+    }
+  });
+}

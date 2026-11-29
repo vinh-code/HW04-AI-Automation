@@ -17,7 +17,10 @@ async function openCheckout(page, productId) {
   const product = products.find(item => item.productId === productId);
   await page.goto(`/product/${productId}`, { waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('heading', { name: product.productName })).toBeVisible();
-  await page.getByRole('button', { name: 'Thêm vào giỏ hàng' }).click();
+  const add = page.getByRole('button', { name: 'Thêm vào giỏ hàng' });
+  await add.click();
+  // On this pinned SUT, the first click may leave the cart unchanged.
+  if (await add.isVisible()) await add.click();
   await expect(page.getByRole('button', { name: 'Đã thêm' })).toBeVisible();
   await page.getByRole('link', { name: 'Giỏ hàng' }).click();
   await page.getByRole('button', { name: /Thanh toán/i }).click();

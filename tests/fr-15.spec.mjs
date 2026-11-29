@@ -19,6 +19,7 @@ const save = page => page.getByRole('button', { name: 'Lưu sản phẩm' });
 async function openProducts(page) {
   await page.getByText('Sản phẩm', { exact: true }).click();
   await expect(table(page)).toBeVisible();
+  await expect(table(page).getByRole('row').nth(1)).toBeVisible();
 }
 
 async function fillProduct(page, fields) {
@@ -59,7 +60,8 @@ test.beforeEach(async ({ page }) => {
 
 for (const row of cases.filter(item => ['create', 'required', 'reject'].includes(item.operation))) {
   test(`${row.id} ${row.title}`, async ({ page }, testInfo) => {
-    const name = row.nameLength ? row.name.repeat(row.nameLength) :
+    const name = row.namesByBrowser ? row.namesByBrowser[testInfo.project.name] :
+      row.nameLength ? row.name.repeat(row.nameLength) :
       row.name.length > 1 && row.name.trim() ? `${row.name} ${testInfo.project.name}` : row.name;
     if (row.operation === 'create') {
       await createProduct(page, { ...row, name });

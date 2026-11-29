@@ -1,6 +1,6 @@
 [
   {"id":"ADM-01","source":"EP normal","title":"tạo sản phẩm có tên tiếng Việt","operation":"create","name":"Loa thử nghiệm","price":"1500000","category":"2","description":"Âm thanh thử nghiệm"},
-  {"id":"ADM-02","source":"BVA-03","title":"tạo sản phẩm có tên một ký tự","operation":"create","name":"A","price":"1500000"},
+  {"id":"ADM-02","source":"BVA-03","title":"tạo sản phẩm có tên một ký tự","operation":"create","namesByBrowser":{"chromium":"A","firefox":"B","webkit":"C"},"price":"1500000"},
   {"id":"ADM-03","source":"BVA-02","title":"bỏ trống tên","operation":"required","name":"","price":"1500000"},
   {"id":"ADM-04","source":"EP spaces","title":"tên chỉ chứa khoảng trắng","operation":"reject","name":"   ","price":"1500000"},
   {"id":"ADM-05","source":"BVA-07","title":"tên dài 256 ký tự","operation":"reject","name":"A","nameLength":256,"price":"1500000"},

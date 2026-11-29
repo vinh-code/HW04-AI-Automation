@@ -1,5 +1,5 @@
 [
-  {"id":"REG-01","source":"EP-01","title":"đăng ký bằng mật khẩu hợp lệ","name":"Nguyễn Văn An","email":"new","password":"Abcdef1@","outcome":"registered"},
+  {"id":"REG-01","source":"EP-01 (adapted)","title":"đăng ký bằng mật khẩu hợp lệ","name":"Nguyễn Văn An","email":"new","password":"ABCdef123@!$","outcome":"registered"},
   {"id":"REG-02","source":"BVA-06 (adapted)","title":"mật khẩu hợp lệ đúng 8 ký tự","name":"Vinh","email":"new","password":"Qwerty7!","outcome":"registered"},
   {"id":"REG-03","source":"BVA-07 (adapted)","title":"mật khẩu hợp lệ 9 ký tự","name":"Vinh","email":"new","password":"Qwertyx7!","outcome":"registered"},
   {"id":"REG-04","source":"EP-03","title":"bỏ trống họ tên","name":"","email":"new","password":"Abcdef1@","outcome":"required","field":"name"},

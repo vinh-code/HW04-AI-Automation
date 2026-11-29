@@ -13,15 +13,10 @@ async function openCheckout(page, productId) {
   await credentials.nth(0).fill(customer.email);
   await credentials.nth(1).fill(customer.password);
   await page.getByRole('button', { name: 'Sign In' }).click();
-  await expect(page).not.toHaveURL(/\/login$/);
+  await expect(page.getByRole('button', { name: 'Thoát' })).toBeVisible();
   const product = products.find(item => item.productId === productId);
-  await page.goto(`/product/${productId}`, { waitUntil: 'domcontentloaded' });
-  await expect(page.getByRole('heading', { name: product.productName })).toBeVisible();
-  const add = page.getByRole('button', { name: 'Thêm vào giỏ hàng' });
-  await add.click();
-  // On this pinned SUT, the first click may leave the cart unchanged.
-  if (await add.isVisible()) await add.click();
-  await expect(page.getByRole('button', { name: 'Đã thêm' })).toBeVisible();
+  const card = page.getByRole('heading', { name: product.productName, exact: true }).locator('..');
+  await card.getByRole('button', { name: 'Thêm vào giỏ', exact: true }).click();
   await page.getByRole('link', { name: 'Giỏ hàng' }).click();
   await page.getByRole('button', { name: /Thanh toán/i }).click();
   await expect(page.getByRole('heading', { name: 'Xác Nhận Đơn Hàng' })).toBeVisible();

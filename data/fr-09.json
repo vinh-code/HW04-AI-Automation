@@ -1,14 +1,14 @@
 [
   {"id":"CPN-01","source":"BVA-01","title":"giảm đúng 10 phần trăm","productId":207,"code":"SAVE10","outcome":"applied","discount":100000,"final":900000},
-  {"id":"CPN-02","source":"EP lowercase (adapted fixed)","title":"chuẩn hóa mã chữ thường","productId":207,"code":"bigbuy","outcome":"applied","discount":50000,"final":950000},
-  {"id":"CPN-03","source":"EP whitespace","title":"bỏ khoảng trắng hai đầu mã","productId":207,"code":" VIP100 ","outcome":"applied","discount":100000,"final":900000},
-  {"id":"CPN-04","source":"EP fixed","title":"giảm số tiền cố định","productId":207,"code":"BIGBUY","outcome":"applied","discount":50000,"final":950000},
+  {"id":"CPN-02","source":"EP-03 (dùng mã fixed)","title":"chuẩn hóa mã chữ thường","productId":207,"code":"bigbuy","outcome":"applied","discount":50000,"final":950000},
+  {"id":"CPN-03","source":"EP-04","title":"bỏ khoảng trắng hai đầu mã","productId":207,"code":" VIP100 ","outcome":"applied","discount":100000,"final":900000},
+  {"id":"CPN-04","source":"EP-02","title":"giảm số tiền cố định","productId":207,"code":"BIGBUY","outcome":"applied","discount":50000,"final":950000},
   {"id":"CPN-05","source":"BVA-07","title":"tổng tiền cao hơn ngưỡng đúng một đồng","productId":205,"code":"BIGBUY","outcome":"applied","discount":50000,"final":450001},
   {"id":"CPN-06","source":"BVA-06","title":"tổng tiền bằng ngưỡng tối thiểu","productId":203,"code":"BIGBUY","outcome":"applied","discount":50000,"final":450000},
   {"id":"CPN-07","source":"BVA-05","title":"tổng tiền thấp hơn ngưỡng đúng một đồng","productId":201,"code":"BIGBUY","outcome":"rejected","error":"Đơn hàng chưa đủ giá trị tối thiểu"},
-  {"id":"CPN-08","source":"EP unknown code","title":"mã không tồn tại","productId":207,"code":"ABC123","outcome":"rejected","error":"Mã giảm giá không tồn tại"},
-  {"id":"CPN-09","source":"EP expired code","title":"mã hết hạn","productId":207,"code":"EXPIRED","outcome":"rejected","error":"Mã giảm giá đã hết hạn"},
-  {"id":"CPN-10","source":"EP empty code","title":"mã rỗng","productId":207,"code":"","outcome":"disabled"},
-  {"id":"CPN-11","source":"EP empty code (whitespace variant)","title":"mã chỉ có khoảng trắng","productId":207,"code":"  ","outcome":"disabled"},
+  {"id":"CPN-08","source":"EP-05","title":"mã không tồn tại","productId":207,"code":"ABC123","outcome":"rejected","error":"Mã giảm giá không tồn tại"},
+  {"id":"CPN-09","source":"EP-08","title":"mã hết hạn","productId":207,"code":"EXPIRED","outcome":"rejected","error":"Mã giảm giá đã hết hạn"},
+  {"id":"CPN-10","source":"EP-06","title":"mã rỗng","productId":207,"code":"","outcome":"disabled"},
+  {"id":"CPN-11","source":"EP-06 (biến thể khoảng trắng)","title":"mã chỉ có khoảng trắng","productId":207,"code":"  ","outcome":"disabled"},
   {"id":"CPN-12","source":"FR-09 UI state extension","title":"xóa mã sau khi đã áp dụng hoàn lại tổng gốc","productId":207,"code":"BIGBUY","outcome":"clear","discount":50000,"final":950000}
 ]

@@ -1,14 +1,14 @@
 [
-  {"id":"ADM-01","source":"EP normal","title":"tạo sản phẩm có tên tiếng Việt","operation":"create","name":"Loa thử nghiệm","price":"1500000","category":"2","description":"Âm thanh thử nghiệm"},
+  {"id":"ADM-01","source":"EP-01 (tên tiếng Việt)","title":"tạo sản phẩm có tên tiếng Việt","operation":"create","name":"Loa thử nghiệm","price":"1500000","category":"2","description":"Âm thanh thử nghiệm"},
   {"id":"ADM-02","source":"BVA-03","title":"tạo sản phẩm có tên một ký tự","operation":"create","namesByBrowser":{"chromium":"A","firefox":"B","webkit":"C"},"price":"1500000"},
   {"id":"ADM-03","source":"BVA-02","title":"bỏ trống tên","operation":"required","name":"","price":"1500000"},
-  {"id":"ADM-04","source":"EP spaces","title":"tên chỉ chứa khoảng trắng","operation":"reject","name":"   ","price":"1500000"},
+  {"id":"ADM-04","source":"EP-07","title":"tên chỉ chứa khoảng trắng","operation":"reject","name":"   ","price":"1500000"},
   {"id":"ADM-05","source":"BVA-07","title":"tên dài 256 ký tự","operation":"reject","name":"A","nameLength":256,"price":"1500000"},
   {"id":"ADM-06","source":"BVA-08","title":"giá bằng 0","operation":"reject","name":"HW04 Giá 0","price":"0"},
-  {"id":"ADM-07","source":"EP negative price","title":"giá âm","operation":"reject","name":"HW04 Giá âm","price":"-1000"},
-  {"id":"ADM-08","source":"EP empty price","title":"bỏ trống giá","operation":"reject","name":"HW04 Thiếu giá","price":""},
-  {"id":"ADM-09","source":"EP edit","title":"đổi tên và giá của sản phẩm rồi tải lại","operation":"edit","name":"HW04 Sản phẩm chờ sửa","price":"1500000","newName":"HW04 Sản phẩm đã sửa","newPrice":"1600000"},
-  {"id":"ADM-10","source":"EP only one product changes","title":"sửa một sản phẩm giữ nguyên sản phẩm khác trong bảng","operation":"isolate","name":"HW04 Sản phẩm mục tiêu","price":"1500000","newName":"HW04 Tên mới","newPrice":"1600000","other":"iPhone 15 Pro Max"},
+  {"id":"ADM-07","source":"EP-11","title":"giá âm","operation":"reject","name":"HW04 Giá âm","price":"-1000"},
+  {"id":"ADM-08","source":"EP-09","title":"bỏ trống giá","operation":"reject","name":"HW04 Thiếu giá","price":""},
+  {"id":"ADM-09","source":"EP-02 (kiểm tra sau tải lại)","title":"đổi tên và giá của sản phẩm rồi tải lại","operation":"edit","name":"HW04 Sản phẩm chờ sửa","price":"1500000","newName":"HW04 Sản phẩm đã sửa","newPrice":"1600000"},
+  {"id":"ADM-10","source":"EP-02 (kiểm tra bảng ngay)","title":"sửa một sản phẩm giữ nguyên sản phẩm khác trong bảng","operation":"isolate","name":"HW04 Sản phẩm mục tiêu","price":"1500000","newName":"HW04 Tên mới","newPrice":"1600000","other":"iPhone 15 Pro Max"},
   {"id":"ADM-11","source":"FR-15 cancel UI extension","title":"hủy sửa giữ nguyên dữ liệu","operation":"cancel","name":"HW04 Sản phẩm chờ hủy","price":"1500000","newName":"HW04 Bản nháp","newPrice":"1600000"},
-  {"id":"ADM-12","source":"EP delete","title":"xóa sản phẩm và xác nhận sau khi tải lại","operation":"delete","name":"HW04 Sản phẩm chờ xóa","price":"1500000"}
+  {"id":"ADM-12","source":"EP-03","title":"xóa sản phẩm và xác nhận sau khi tải lại","operation":"delete","name":"HW04 Sản phẩm chờ xóa","price":"1500000"}
 ]

@@ -45,3 +45,24 @@ for (const row of cases.filter(item => item.outcome === 'applied')) {
     await assertApplied(page, row);
   });
 }
+
+for (const row of cases.filter(item => item.outcome !== 'applied')) {
+  test(`${row.id} ${row.title}`, async ({ page }) => {
+    const original = await openCheckout(page, row.productId);
+    await input(page).fill(row.code);
+    if (row.outcome === 'disabled') {
+      await expect(apply(page)).toBeDisabled();
+    } else {
+      await apply(page).click();
+      if (row.outcome === 'clear') {
+        await assertApplied(page, row);
+        await input(page).clear();
+        await expect(apply(page)).toBeDisabled();
+      } else {
+        await expect(page.getByText(row.error, { exact: false })).toBeVisible();
+      }
+    }
+    await expect(savings(page)).toBeHidden();
+    await expect(total(page)).toContainText(money(original));
+  });
+}

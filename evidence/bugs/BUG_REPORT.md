@@ -1,9 +1,11 @@
 # Báo cáo lỗi EShop
 
 Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở lượt chạy chính thức.
-Ảnh được đính kèm tự động khi assertion thất bại. Link GitHub Issues sẽ được điền sau khi đăng.
+Ảnh được đính kèm tự động khi assertion thất bại. [Xem 7 GitHub Issue trên repo công khai](https://github.com/vinh-code/HW04-AI-Automation/issues).
 
 ## HW04-FR01-01 · Form từ chối mật khẩu hợp lệ
+
+[GitHub Issue #1](https://github.com/vinh-code/HW04-AI-Automation/issues/1)
 
 - **Mức độ** Nghiêm trọng
 - **Ca thất bại** REG-01, REG-02, REG-03
@@ -17,6 +19,8 @@ Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở l�
 
 ## HW04-FR01-02 · Thiếu ô xác nhận mật khẩu
 
+[GitHub Issue #2](https://github.com/vinh-code/HW04-AI-Automation/issues/2)
+
 - **Mức độ** Trung bình
 - **Ca thất bại** REG-12
 - **Thao tác** Mở trang Đăng ký và quan sát form.
@@ -26,6 +30,8 @@ Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở l�
 ![Ảnh chạy thật cho REG-12](HW04-FR01-02-REG-12.png)
 
 ## HW04-FR09-01 · Sai số tiền giảm và tổng phải trả cho mã phần trăm
+
+[GitHub Issue #3](https://github.com/vinh-code/HW04-AI-Automation/issues/3)
 
 - **Mức độ** Nghiêm trọng
 - **Ca thất bại** CPN-01
@@ -37,6 +43,8 @@ Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở l�
 
 ## HW04-FR09-02 · Từ chối mã khi tổng giỏ đúng bằng ngưỡng
 
+[GitHub Issue #4](https://github.com/vinh-code/HW04-AI-Automation/issues/4)
+
 - **Mức độ** Trung bình
 - **Ca thất bại** CPN-06
 - **Thao tác** Đăng nhập khách, đưa sản phẩm 500.000 ₫ vào giỏ, mở Checkout và áp dụng BIGBUY.
@@ -46,6 +54,8 @@ Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở l�
 ![Ảnh chạy thật cho CPN-06](HW04-FR09-02-CPN-06.png)
 
 ## HW04-FR15-01 · Admin lưu được tên sản phẩm chỉ có khoảng trắng hoặc vượt giới hạn
+
+[GitHub Issue #5](https://github.com/vinh-code/HW04-AI-Automation/issues/5)
 
 - **Mức độ** Trung bình
 - **Ca thất bại** ADM-04, ADM-05
@@ -58,6 +68,8 @@ Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở l�
 
 ## HW04-FR15-02 · Admin lưu được sản phẩm có giá không hợp lệ
 
+[GitHub Issue #6](https://github.com/vinh-code/HW04-AI-Automation/issues/6)
+
 - **Mức độ** Trung bình
 - **Ca thất bại** ADM-06, ADM-07, ADM-08
 - **Thao tác** Mở form tạo sản phẩm với tên và danh mục hợp lệ. Lần lượt nhập giá 0, giá −1000 hoặc bỏ trống, rồi nhấn Lưu sản phẩm.
@@ -69,6 +81,8 @@ Các lỗi dưới đây xuất hiện trên Chromium, Firefox và WebKit ở l�
 - [Ảnh ADM-08](HW04-FR15-02-ADM-08.png)
 
 ## HW04-FR15-03 · Sửa một sản phẩm đổi tên các sản phẩm khác trong bảng Admin
+
+[GitHub Issue #7](https://github.com/vinh-code/HW04-AI-Automation/issues/7)
 
 - **Mức độ** Nghiêm trọng
 - **Ca thất bại** ADM-10

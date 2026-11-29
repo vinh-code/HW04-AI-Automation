@@ -61,4 +61,4 @@ Có **7 lỗi** khi gộp các ca có cùng nhóm nguyên nhân. Ảnh và bư�
 - `HW04-FR15-02` Admin lưu được sản phẩm có giá không hợp lệ (ADM-06, ADM-07, ADM-08).
 - `HW04-FR15-03` Sửa một sản phẩm đổi tên các sản phẩm khác trong bảng Admin (ADM-10).
 
-[Kịch bản quay video](docs/DEMO.md) dùng FR-09 để minh họa luồng trọn vẹn. [Agent Skill](skills/web-automation/SKILL.md) quy định cách chọn ca, dựng dữ liệu, xác nhận kết quả và thu thập minh chứng cho một tính năng web. Link YouTube Unlisted và repo GitHub công khai sẽ bổ sung sau khi sinh viên quay và xác nhận đăng.
+[Kịch bản quay video](docs/DEMO.md) dùng FR-09 để minh họa luồng trọn vẹn. [Agent Skill](skills/web-automation/SKILL.md) quy định cách chọn ca, dựng dữ liệu, xác nhận kết quả và thu thập minh chứng cho một tính năng web. Link YouTube Unlisted sẽ bổ sung sau khi sinh viên quay. [Repo GitHub công khai](https://github.com/vinh-code/HW04-AI-Automation) · [7 GitHub Issue có ảnh](https://github.com/vinh-code/HW04-AI-Automation/issues).

@@ -146,3 +146,11 @@ Các bước bên dưới là những gì Codex thực hiện sau prompt bắt �
 | Rà soát và thử lại | `43a2207` sửa locator đăng ký; `274c285` xử lý bước chuẩn bị giỏ và tên thử riêng; `eff6ffe` dùng thẻ sản phẩm trên danh sách để giữ phiên; `f00a9e0` kiểm tra giá trị tiền chính xác và đưa hàng lỗi vào khung ảnh. |
 | Thực thi chính thức | 9 tổ hợp tính năng–trình duyệt, 108 lượt thực thi, 72 pass, 36 fail, 7 lỗi EShop. Nguồn `evidence/runs/manifest.json` và 9 HTML report. |
 | Kiểm tra hiện vật | Mở 9 report bằng Chromium, xác nhận `Run by: 23120202`, thời điểm ISO, tên trình duyệt và số pass/fail. |
+
+## Tương tác 4
+
+**Công cụ** ChatGPT/Codex và GitHub CLI · **Prompt gửi lúc** 2026-11-29T13:04:03+07:00
+
+> ok đăng lên repo giúp tôi lun đi
+
+**Đầu ra** Đã tạo [repo GitHub công khai](https://github.com/vinh-code/HW04-AI-Automation), đẩy nhánh `main` và đăng [7 GitHub Issue](https://github.com/vinh-code/HW04-AI-Automation/issues) có ảnh bằng chứng từ lượt chạy chính thức.

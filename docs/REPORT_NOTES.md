@@ -1,6 +1,5 @@
 # Kết quả cần cập nhật trước khi nộp
 
-- Repo GitHub công khai và link GitHub Issues có ảnh bằng chứng. Các ảnh mới lấy từ `evidence/bugs/`.
 - Link YouTube Unlisted cho demo thực thi và Agent Skill.
 - Điểm tự đánh giá trong README và tên ZIP.
 - Xác nhận phần rà soát của sinh viên trong báo cáo. Khi có thêm tương tác AI, nối prompt và đầu ra thật vào AI Audit Report trước khi xuất lại PDF.

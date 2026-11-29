@@ -1,0 +1,14 @@
+[
+  {"id":"REG-01","source":"EP-01","title":"đăng ký bằng mật khẩu hợp lệ","name":"Nguyễn Văn An","email":"new","password":"Abcdef1@","outcome":"registered"},
+  {"id":"REG-02","source":"BVA-06 (adapted)","title":"mật khẩu hợp lệ đúng 8 ký tự","name":"Vinh","email":"new","password":"Qwerty7!","outcome":"registered"},
+  {"id":"REG-03","source":"BVA-07 (adapted)","title":"mật khẩu hợp lệ 9 ký tự","name":"Vinh","email":"new","password":"Qwertyx7!","outcome":"registered"},
+  {"id":"REG-04","source":"EP-03","title":"bỏ trống họ tên","name":"","email":"new","password":"Abcdef1@","outcome":"required","field":"name"},
+  {"id":"REG-05","source":"EP-07","title":"bỏ trống email","name":"Vinh","email":"","password":"Abcdef1@","outcome":"required","field":"email"},
+  {"id":"REG-06","source":"EP-12","title":"bỏ trống mật khẩu","name":"Vinh","email":"new","password":"","outcome":"required","field":"password"},
+  {"id":"REG-07","source":"EP-11","title":"mật khẩu 7 ký tự","name":"Vinh","email":"new","password":"Abcd1@x","outcome":"weak"},
+  {"id":"REG-08","source":"EP-13","title":"mật khẩu thiếu chữ hoa","name":"Vinh","email":"new","password":"abcdef1@","outcome":"weak"},
+  {"id":"REG-09","source":"EP-14","title":"mật khẩu thiếu chữ thường","name":"Vinh","email":"new","password":"ABCDEF1@","outcome":"weak"},
+  {"id":"REG-10","source":"EP-15","title":"mật khẩu thiếu chữ số","name":"Vinh","email":"new","password":"Abcdefg@","outcome":"weak"},
+  {"id":"REG-11","source":"EP-16","title":"mật khẩu thiếu ký tự đặc biệt","name":"Vinh","email":"new","password":"Abcdefg1","outcome":"weak"},
+  {"id":"REG-12","source":"FR-01 confirmation requirement","title":"form có trường xác nhận mật khẩu","outcome":"confirmation"}
+]

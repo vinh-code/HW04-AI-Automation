@@ -1,0 +1,32 @@
+f00a9e0	2026-11-29T12:58:09+07:00	Phạm Quang Vinh	Assert exact coupon amounts and capture invalid product rows in view
+
+tests/fr-09.spec.mjs
+tests/fr-15.spec.mjs
+eff6ffe	2026-11-29T12:56:19+07:00	Phạm Quang Vinh	Preserve customer session by using the storefront cart control
+
+tests/fr-09.spec.mjs
+274c285	2026-11-29T12:53:26+07:00	Phạm Quang Vinh	Stabilize coupon cart setup and isolate admin data across browsers
+
+tests/fr-09.spec.mjs
+tests/fr-15.spec.mjs
+dde2b63	2026-11-29T12:52:48+07:00	Phạm Quang Vinh	Verify admin update, cancel, deletion and unrelated product rows
+
+tests/fr-15.spec.mjs
+4a44d3a	2026-11-29T12:52:48+07:00	Phạm Quang Vinh	Add admin product creation and invalid field cases
+
+tests/fr-15.spec.mjs
+43a2207	2026-11-29T12:52:48+07:00	Phạm Quang Vinh	Fix registration locators after reproducing unlabeled inputs
+
+tests/fr-01.spec.mjs
+e0ed8cf	2026-11-29T12:51:17+07:00	Phạm Quang Vinh	Verify coupon rejection, disabled input and cleared pricing
+
+tests/fr-09.spec.mjs
+bfd5247	2026-11-29T12:51:17+07:00	Phạm Quang Vinh	Automate coupon application and verify displayed totals
+
+tests/fr-09.spec.mjs
+d2a004b	2026-11-29T12:51:17+07:00	Phạm Quang Vinh	Cover missing registration inputs and rejected passwords
+
+tests/fr-01.spec.mjs
+f5af3c2	2026-11-29T12:51:17+07:00	Phạm Quang Vinh	Add data-driven registration success and password boundary cases
+
+tests/fr-01.spec.mjs

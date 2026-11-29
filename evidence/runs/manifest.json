@@ -1,0 +1,92 @@
+[
+  {
+    "feature": "FR-01",
+    "browser": "chromium",
+    "startedAt": "2026-11-29T05:58:23.992Z",
+    "directory": "fr-01-chromium",
+    "status": 1,
+    "passed": 8,
+    "failed": 4,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-01",
+    "browser": "firefox",
+    "startedAt": "2026-11-29T05:58:42.863Z",
+    "directory": "fr-01-firefox",
+    "status": 1,
+    "passed": 8,
+    "failed": 4,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-01",
+    "browser": "webkit",
+    "startedAt": "2026-11-29T05:59:07.307Z",
+    "directory": "fr-01-webkit",
+    "status": 1,
+    "passed": 8,
+    "failed": 4,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-09",
+    "browser": "chromium",
+    "startedAt": "2026-11-29T05:59:33.136Z",
+    "directory": "fr-09-chromium",
+    "status": 1,
+    "passed": 10,
+    "failed": 2,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-09",
+    "browser": "firefox",
+    "startedAt": "2026-11-29T05:59:52.362Z",
+    "directory": "fr-09-firefox",
+    "status": 1,
+    "passed": 10,
+    "failed": 2,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-09",
+    "browser": "webkit",
+    "startedAt": "2026-11-29T06:00:16.121Z",
+    "directory": "fr-09-webkit",
+    "status": 1,
+    "passed": 10,
+    "failed": 2,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-15",
+    "browser": "chromium",
+    "startedAt": "2026-11-29T06:00:45.393Z",
+    "directory": "fr-15-chromium",
+    "status": 1,
+    "passed": 6,
+    "failed": 6,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-15",
+    "browser": "firefox",
+    "startedAt": "2026-11-29T06:00:58.656Z",
+    "directory": "fr-15-firefox",
+    "status": 1,
+    "passed": 6,
+    "failed": 6,
+    "skipped": 0
+  },
+  {
+    "feature": "FR-15",
+    "browser": "webkit",
+    "startedAt": "2026-11-29T06:01:30.155Z",
+    "directory": "fr-15-webkit",
+    "status": 1,
+    "passed": 6,
+    "failed": 6,
+    "skipped": 0
+  }
+]

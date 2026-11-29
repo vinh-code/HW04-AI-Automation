@@ -1,0 +1,65 @@
+[
+  {
+    "id": "HW04-FR01-01",
+    "title": "Form từ chối mật khẩu hợp lệ",
+    "severity": "Nghiêm trọng",
+    "cases": ["REG-01", "REG-02", "REG-03"],
+    "steps": "Mở Đăng ký, nhập họ tên, email mới và mật khẩu hợp lệ có chữ hoa, chữ thường, chữ số, ký tự đặc biệt. Gửi form.",
+    "expected": "Đăng ký thành công và chuyển sang trang Đăng nhập.",
+    "actual": "Form ở lại /register và hiện thông báo Mật khẩu quá yếu, kể cả mật khẩu có đúng 8 ký tự hoặc dài hơn."
+  },
+  {
+    "id": "HW04-FR01-02",
+    "title": "Thiếu ô xác nhận mật khẩu",
+    "severity": "Trung bình",
+    "cases": ["REG-12"],
+    "steps": "Mở trang Đăng ký và quan sát form.",
+    "expected": "Có trường Mật khẩu và trường Xác nhận mật khẩu.",
+    "actual": "Form chỉ có một ô mật khẩu."
+  },
+  {
+    "id": "HW04-FR09-01",
+    "title": "Sai số tiền giảm và tổng phải trả cho mã phần trăm",
+    "severity": "Nghiêm trọng",
+    "cases": ["CPN-01"],
+    "steps": "Đăng nhập khách, đưa sản phẩm 1.000.000 ₫ vào giỏ, mở Checkout và áp dụng SAVE10.",
+    "expected": "Giảm 100.000 ₫, còn phải trả 900.000 ₫.",
+    "actual": "Giao diện báo áp dụng thành công, nhưng hiển thị tiền giảm −9.000.000 ₫ và phải trả 10.000.000 ₫."
+  },
+  {
+    "id": "HW04-FR09-02",
+    "title": "Từ chối mã khi tổng giỏ đúng bằng ngưỡng",
+    "severity": "Trung bình",
+    "cases": ["CPN-06"],
+    "steps": "Đăng nhập khách, đưa sản phẩm 500.000 ₫ vào giỏ, mở Checkout và áp dụng BIGBUY.",
+    "expected": "Chấp nhận vì tổng giỏ bằng ngưỡng 500.000 ₫, giảm 50.000 ₫, còn 450.000 ₫.",
+    "actual": "Thông báo đơn hàng chưa đủ giá trị tối thiểu dù số tiền gốc đúng bằng ngưỡng."
+  },
+  {
+    "id": "HW04-FR15-01",
+    "title": "Admin lưu được tên sản phẩm chỉ có khoảng trắng hoặc vượt giới hạn",
+    "severity": "Trung bình",
+    "cases": ["ADM-04", "ADM-05"],
+    "steps": "Đăng nhập Admin, mở Sản phẩm và điền giá hợp lệ. Lần lượt thử tên chỉ có khoảng trắng và tên 256 ký tự, rồi nhấn Lưu sản phẩm.",
+    "expected": "Từ chối cả hai giá trị theo ràng buộc tên bắt buộc và dài tối đa 255 ký tự. Với tên chỉ có khoảng trắng, dùng giả định trim của HW02.",
+    "actual": "Lưu thành công, request từ form trả HTTP 200 và có thêm dòng trong bảng."
+  },
+  {
+    "id": "HW04-FR15-02",
+    "title": "Admin lưu được sản phẩm có giá không hợp lệ",
+    "severity": "Trung bình",
+    "cases": ["ADM-06", "ADM-07", "ADM-08"],
+    "steps": "Mở form tạo sản phẩm với tên và danh mục hợp lệ. Lần lượt nhập giá 0, giá −1000 hoặc bỏ trống, rồi nhấn Lưu sản phẩm.",
+    "expected": "Từ chối vì giá là trường bắt buộc và phải lớn hơn 0.",
+    "actual": "Sản phẩm xuất hiện trong bảng và request từ form trả HTTP 200 trong cả ba tình huống."
+  },
+  {
+    "id": "HW04-FR15-03",
+    "title": "Sửa một sản phẩm đổi tên các sản phẩm khác trong bảng Admin",
+    "severity": "Nghiêm trọng",
+    "cases": ["ADM-10"],
+    "steps": "Tạo sản phẩm thử. Sửa tên và giá của đúng sản phẩm đó, nhấn Lưu và quan sát bảng ngay sau thông báo.",
+    "expected": "Dòng vừa sửa đổi tên. Dòng iPhone 15 Pro Max và các dòng khác giữ nguyên tên.",
+    "actual": "Các dòng đang hiển thị cùng mang tên mới và dòng tên cũ iPhone 15 Pro Max biến mất. Ca ADM-09 kiểm chứng thay đổi của dòng đã sửa sau khi tải lại."
+  }
+]

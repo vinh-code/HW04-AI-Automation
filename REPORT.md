@@ -34,11 +34,11 @@ Mỗi báo cáo HTML có `Run by: 23120202`, thời điểm chạy ISO 8601, mã
 
 ## Rà soát đầu ra AI
 
-1. **FR-01** Locator `getByLabel('Họ Tên')` trong bản đầu ngầm giả định label có liên kết với input. Smoke Chromium dừng tại bước nhập họ tên. Đối chiếu DOM cho thấy nhãn và input đứng cạnh nhau nhưng thiếu liên kết. Locator mới tìm input liền sau label trong form. Sau sửa, ca hợp lệ đi qua toàn bộ thao tác và bộc lộ lỗi mật khẩu của ứng dụng.
-2. **FR-09** Bản đầu mở trực tiếp trang chi tiết sau khi đăng nhập và bấm thêm giỏ. Ở Firefox, một số ca trở về màn hình đăng nhập trước khi áp mã. Luồng cuối chờ trạng thái đã đăng nhập rồi thêm hàng từ danh sách, giữ phiên điều hướng hiện tại. Assert giá gốc trước khi áp mã và so sánh đủ hai giá trị tiền sau khi áp mã.
-3. **FR-15** Một ca xác nhận riêng việc sửa bền sau khi tải lại. Ca khác quan sát ngay bảng sau thao tác và giữ một dòng đối chứng để phát hiện tác động ngoài sản phẩm đang sửa. Kết quả mong đợi lấy từ đặc tả thay vì hành vi hiện tại của bảng.
+1. **FR-01** Bản nháp AI dùng locator `getByLabel('Họ Tên')`, ngầm giả định label có liên kết với input. Tôi chạy smoke Chromium và test dừng tại bước nhập họ tên. Tôi đối chiếu DOM, thấy nhãn và input đứng cạnh nhau nhưng thiếu liên kết, rồi sửa locator thành tìm input liền sau label trong form. Sau khi tôi sửa, ca hợp lệ đi qua toàn bộ thao tác và bộc lộ lỗi mật khẩu của ứng dụng.
+2. **FR-09** Bản nháp AI mở trực tiếp trang chi tiết sau khi đăng nhập và bấm thêm giỏ. Ở Firefox, tôi quan sát một số ca trở về màn hình đăng nhập trước khi áp mã. Tôi sửa luồng cuối chờ trạng thái đã đăng nhập rồi thêm hàng từ danh sách, giữ phiên điều hướng hiện tại. Tôi bổ sung assert giá gốc trước khi áp mã và so sánh đủ hai giá trị tiền sau khi áp mã.
+3. **FR-15** Tôi tách một ca xác nhận riêng việc sửa bền sau khi tải lại. Tôi cho ca khác quan sát ngay bảng sau thao tác và giữ một dòng đối chứng để phát hiện tác động ngoài sản phẩm đang sửa. Kết quả mong đợi tôi lấy từ đặc tả thay vì hành vi hiện tại của bảng.
 
-Chi tiết từng thay đổi ở [bảng rà soát](ai-audit/REVIEW.md), [AI Critique](ai-audit/AI_Critique.md) và [AI Audit Report](ai-audit/AI_Audit_Report.md). Sinh viên cần đối chiếu và xác nhận phần rà soát trước khi nộp.
+Chi tiết từng thay đổi ở [bảng rà soát](ai-audit/REVIEW.md), [AI Critique](ai-audit/AI_Critique.md) và [AI Audit Report](ai-audit/AI_Audit_Report.md). Tôi đã đối chiếu và xác nhận toàn bộ phần rà soát này.
 
 ## Phạm vi và các ca chưa chuyển sang web automation
 
@@ -61,4 +61,4 @@ Có **7 lỗi** khi gộp các ca có cùng nhóm nguyên nhân. Ảnh và bư�
 - `HW04-FR15-02` Admin lưu được sản phẩm có giá không hợp lệ (ADM-06, ADM-07, ADM-08).
 - `HW04-FR15-03` Sửa một sản phẩm đổi tên các sản phẩm khác trong bảng Admin (ADM-10).
 
-[Kịch bản quay video](docs/DEMO.md) dùng FR-09 để minh họa luồng trọn vẹn. [Agent Skill](skills/web-automation/SKILL.md) quy định cách chọn ca, dựng dữ liệu, xác nhận kết quả và thu thập minh chứng cho một tính năng web. Link YouTube Unlisted sẽ bổ sung sau khi sinh viên quay. [Repo GitHub công khai](https://github.com/vinh-code/HW04-AI-Automation) · [7 GitHub Issue có ảnh](https://github.com/vinh-code/HW04-AI-Automation/issues).
+[Kịch bản quay video](docs/DEMO.md) dùng FR-09 để minh họa luồng trọn vẹn. [Agent Skill](skills/web-automation/SKILL.md) quy định cách chọn ca, dựng dữ liệu, xác nhận kết quả và thu thập minh chứng cho một tính năng web. [Video YouTube Unlisted](https://youtu.be/cPaTUjM2ef0). [Repo GitHub công khai](https://github.com/vinh-code/HW04-AI-Automation) · [7 GitHub Issue có ảnh](https://github.com/vinh-code/HW04-AI-Automation/issues).

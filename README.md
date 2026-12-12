@@ -14,7 +14,7 @@
 - [Kết quả từng test case](docs/TEST_CASES.md) · [9 báo cáo Playwright HTML](evidence/runs/README.md)
 - [Báo cáo lỗi và ảnh chụp](evidence/bugs/BUG_REPORT.md) · [Git commit log](git-commit-log.txt)
 - [AI Audit Report](ai-audit/AI_Audit_Report.md) · [AI Critique](ai-audit/AI_Critique.md) · [Agent Skill](skills/web-automation/SKILL.md)
-- **Video YouTube Unlisted** [Xem demo FR-09](https://youtu.be/cPaTUjM2ef0) · [Kịch bản demo](docs/DEMO.md)
+- **Video YouTube Unlisted** [Xem demo FR-09](https://youtu.be/AVTnX2tP4nk) · [Kịch bản demo](docs/DEMO.md)
 - [Repo GitHub công khai](https://github.com/vinh-code/HW04-AI-Automation) · [7 GitHub Issue có ảnh](https://github.com/vinh-code/HW04-AI-Automation/issues)
 
 ## Chạy lại
